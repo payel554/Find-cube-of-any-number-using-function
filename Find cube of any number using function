@@ -1,0 +1,19 @@
+#include <stdio.h>
+
+int cube(int num) 
+{
+    int c = num * num * num;
+    return c; 
+}
+  
+int main() {
+    int num, c;
+
+    printf("Enter any number: ");
+    scanf("%d", &num);
+
+    c = cube(num);
+
+    printf("Cube of %d is %d", num, c); 
+    return 0;
+}
